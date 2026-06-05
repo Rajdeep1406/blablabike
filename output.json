@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "R",
+        "osm_id": 1942586,
+        "osm_key": "place",
+        "osm_value": "city",
+        "type": "city",
+        "countrycode": "IN",
+        "name": "Delhi",
+        "country": "India",
+        "extent": [
+          76.8388351,
+          28.8834464,
+          77.3452524,
+          28.4046285
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2197713,
+          28.6328027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "R",
+        "osm_id": 128565,
+        "osm_key": "place",
+        "osm_value": "village",
+        "type": "city",
+        "postcode": "52223",
+        "countrycode": "US",
+        "name": "Delhi",
+        "county": "Delaware",
+        "state": "Iowa",
+        "country": "United States",
+        "extent": [
+          -91.3406123,
+          42.4376091,
+          -91.3208259,
+          42.4230572
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.3309112,
+          42.4297057
+        ]
+      }
+    }
+  ]
+}
